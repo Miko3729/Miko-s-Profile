@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jhon Miko T. Mesias — Student Portfolio</title>
+  <meta name="description" content="Portfolio of Jhon Miko T. Mesias, BS Information Technology student and aspiring full stack web developer based in Bislig, Philippines." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">Miko's Profile<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary hide-sm">
+        Let's talk <span class="material-symbols-outlined">arrow_forward</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <canvas class="hero-mesh" id="heroMesh" aria-hidden="true"></canvas>
+      <div class="hero-glow"></div>
+      <div class="container hero-content fade-in">
+        <div class="avatar">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb6SJHClG6PMJTH2u7kTdrdIbNzRLnyiB_JvcolYXSuaoOU_-ZE5lIJtnxY4yabVCP_JJMNhPbRnVN7tL9QubeyHakrSRS7mZXXkaB2t4eoZk65Naou0N-avl6GDEPKLHt1dpfzi5_aKL8JNyn2N91oVPNX1HD9_ANZXYGLkln19R7j4RC1VWDHZrTOJsZ9U1noLiCbDJbQ06Vrwjgck_-0qRXZJZjGQ3OlgYDeqpb9xfRHyXfhafDiGqURLhwzydrdltDI3scUtjoUR4" alt="Portrait of Jhon Miko T. Mesias" />
+        </div>
+        <h1><span class="word">Jhon</span> <span class="word">Miko</span> <span class="word">T.</span> <span class="word">Mesias</span></h1>
+        <p class="hero-role" id="heroRole" aria-hidden="true"><span id="heroRoleText">Aspiring Full-Stack Web Developer</span></p>
+        <p class="hero-sub">Welcome to My Student Profile</p>
+        <div class="quote-card">
+          <span class="material-symbols-outlined quote-icon">format_quote</span>
+          <blockquote>
+            "The LORD is my shepherd; I lack nothing." (Psalm 23:1)<br />
+            "I can do all things through Christ who strengthens me." (Philippians 4:13)
+          </blockquote>
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span class="material-symbols-outlined">keyboard_double_arrow_down</span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section bg-surface">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">The Foundation</span>
+          <h2>About Me</h2>
+          <p class="lead">Hi, I am Jhon Miko T. Mesias, a dedicated 19-year-old IT student at De La Salle John Bosco College, currently residing in the vibrant city of Bislig. My journey into the world of technology is fueled by a passion for creating digital solutions that are both functional and beautiful.</p>
+          <div class="callout">
+            <h3>Career Goal</h3>
+            <p>To become a <strong class="accent">full stack web developer</strong>, bridging the gap between sophisticated back-end logic and intuitive front-end experiences.</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="material-symbols-outlined info-icon">person</span>
+            <div class="info-label">Age</div>
+            <div class="info-value">19 Years Old</div>
+          </div>
+          <div class="info-card">
+            <span class="material-symbols-outlined info-icon">location_on</span>
+            <div class="info-label">Address</div>
+            <div class="info-value">Purok 16, Bislig</div>
+          </div>
+          <div class="info-card info-card-wide">
+            <span class="material-symbols-outlined info-icon">school</span>
+            <div class="info-label">Course</div>
+            <div class="info-value">BS in Information Technology (1st Year)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section bg-surface-low">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">My Path</span>
+          <h2>Educational Background</h2>
+        </div>
+        <div class="timeline">
+          <div class="tl-line"></div>
+          <div class="tl-pulse" aria-hidden="true"></div>
+          <div class="tl-item tl-right">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tag accent">Current</span>
+              <h4>De La Salle John Bosco College</h4>
+              <p>College Education</p>
+            </div>
+          </div>
+          <div class="tl-item tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tag">Senior High School</span>
+              <h4>Andres Soriano Colleges</h4>
+              <p>Bislig City, Philippines</p>
+            </div>
+          </div>
+          <div class="tl-item tl-right">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tag">Junior High School</span>
+              <h4>Bislig City National High School</h4>
+              <p>Public Secondary Education</p>
+            </div>
+          </div>
+          <div class="tl-item tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <span class="tag">Elementary</span>
+              <h4>Recaredo Castillo Elementary School</h4>
+              <p>Foundation Years</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section bg-surface">
+      <div class="container grid-2">
+        <div>
+          <h2>Technical Stack</h2>
+          <div class="chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">SQL</span>
+            <span class="chip">PHP</span>
+            <span class="chip">Java</span>
+            <span class="chip chip-alt">VS Code</span>
+            <span class="chip chip-alt">Claude AI</span>
+          </div>
+        </div>
+        <div>
+          <h2>Soft Skills</h2>
+          <div class="soft-grid">
+            <div class="soft"><span class="material-symbols-outlined">forum</span><span>Communication</span></div>
+            <div class="soft"><span class="material-symbols-outlined">psychology</span><span>Adaptability</span></div>
+            <div class="soft"><span class="material-symbols-outlined">lightbulb</span><span>Problem-Solving</span></div>
+            <div class="soft"><span class="material-symbols-outlined">assignment</span><span>Organization</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section bg-surface-low">
+      <div class="container">
+        <div class="projects-head">
+          <div>
+            <span class="eyebrow">My Works</span>
+            <h2>Featured Projects</h2>
+          </div>
+          <a href="#projects" class="link-accent hide-sm">View All Projects</a>
+        </div>
+        <div class="projects-grid">
+          <article class="project">
+            <div class="project-img">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiPrEJNYP1cZoXWKHsso1gMFIbkSd2J1Q9CYggvX_hhsMiT11VuQFi6YK-k9mvbLDhcMYvR5rDTU_HDrZG0wvq3pGTtYyaa0boqZvT9P0vVQb4cXKlb1D6vfrTaxazN-PuQ0CKOE-s1UZamxJSdEzSMHYYhI4bAJASU_Q_3W0i6xvhkoIIHOyMKSzVj7pvTyzL2ch0cn5QXvyX0S1vxDZcOqR72jYabq-M_9vHg-gZaiMIWAcSiXapUQ" alt="Whammy Online Ordering" />
+              <span class="badge">In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3>Whammy Online Ordering</h3>
+              <p>A complete digital solution for Whammy Burgers and Footlongs, featuring real-time ordering and menu management.</p>
+              <div class="tags"><span>VS Code</span><span>Claude AI</span><span>Lovable</span></div>
+              <button class="btn btn-outline" type="button" data-project="whammy">Details</button>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-img">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA_AQoRveZpiSAL639V4CxrHoLsqkQbLRWhvn80zUOExb9-FoW_O7ZKJ-4cGUIviYqdawMQrLtidRwzBMhGtcO4NGhmnetmQSd5UxL68TITEu0TFNj7RrgJtwtJtp1yzGwy-Vb0bJ1ky3nKKgcyybXdaylVamy2kVEkoUGnUw8V7H1n9BB1NLQMRpDIl6aYG2T7srDUMUbNnTWM1spTBbFZo9KDhvdyYbzKdMkRcsjd2O_fezFv5C58E4stISUcOLut-M" alt="Graph Theory in Real Life Visualizer" />
+              <span class="badge">Live Project</span>
+            </div>
+            <div class="project-body">
+              <h3>Graph Theory in Real Life</h3>
+              <p>Explore the mathematics of networks — vertices, edges, and weighted paths through an interactive visualizer running Dijkstra's algorithm and graph traversals.</p>
+              <div class="tags"><span>VS Code</span><span>Claude AI</span></div>
+              <button class="btn btn-outline" type="button" data-project="graph">Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section bg-surface">
+      <div class="container">
+        <div class="cert-card">
+          <div class="cert-body">
+            <h2 class="cert-title">Certificates &amp; Achievements</h2>
+            <ul class="cert-list">
+              <li><span class="material-symbols-outlined">verified</span><div><h4>Cybersecurity Awareness Seminar</h4><p>Department of Information and Communications Technology (DICT)</p></div></li>
+              <li><span class="material-symbols-outlined">military_tech</span><div><h4>Dean's Lister (2nd Semester) — De La Salle John Bosco College</h4><p>Academic Excellence Recognition</p></div></li>
+              <li><span class="material-symbols-outlined">emoji_events</span><div><h4>3rd Place, AutoCAD Competition — Division Festival of Talents</h4><p>Technical-Vocational Skills Recognition</p></div></li>
+            </ul>
+          </div>
+          <div class="cert-medal">
+            <div class="medal"><span class="material-symbols-outlined">emoji_events</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section bg-surface-low">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Professional Journey</span>
+          <h2>Work Experience</h2>
+        </div>
+        <div class="exp-list">
+          <div class="exp">
+            <div class="exp-head">
+              <div>
+                <h3>Zion Global Services</h3>
+                <p class="exp-role">Property Management</p>
+              </div>
+              <span class="exp-date">2025</span>
+            </div>
+            <p>As a Property Management Assistant, I utilize platforms like Furnished Finder and Zillow to search for rental properties that align with each client's unique needs and preferences. I create detailed Excel trackers that organize key information such as the date the inquiry was received, property location, duration of stay, family details, pricing, availability, and homeowner contact information.</p>
+          </div>
+          <div class="exp">
+            <div class="exp-head">
+              <div>
+                <h3>Zion Global Services</h3>
+                <p class="exp-role">Data encoder for tracking lease</p>
+              </div>
+              <span class="exp-date">2024 – 2025</span>
+            </div>
+            <p>I create detailed Excel trackers that organize key information such as the date the inquiry was received, property location, duration of stay, family details, pricing, availability, and homeowner contact information. This helps clients easily compare options and ensures all relevant details are accessible and well-structured.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="section resume">
+      <div class="container center">
+        <h2>Ready to Collaborate?</h2>
+        <p class="resume-sub">I am currently looking for internship opportunities and collaborative projects. Download my full resume to see my academic records.</p>
+        <div class="cta-row">
+        
+           
+          </button>
+         <a href="resume.pdf" download class="btn btn-secondary">Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section bg-surface">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Contact Details</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon"><span class="material-symbols-outlined">mail</span></div>
+              <div><div class="contact-label">Email Me</div><div>mjhonmiko@gmail.com</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><span class="material-symbols-outlined">call</span></div>
+              <div><div class="contact-label">Call Me</div><div>0975 251 0391</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><span class="material-symbols-outlined">public</span></div>
+              <div><div class="contact-label">Facebook</div><div>Jhon Miko Mesias</div></div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" type="text" name="name" placeholder="Your Name" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="your@email.com" autocomplete="email" required />
+            </div>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">Jhon Miko T. Mesias</div>
+      <div>© <span id="year"></span> Built with passion in Bislig, Philippines.</div>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <span class="modal-kicker" id="modalKicker"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
